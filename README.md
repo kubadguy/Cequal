@@ -1,2 +1,1 @@
-# Cequal
-C== is the besst
+# C== Compiler Project"
